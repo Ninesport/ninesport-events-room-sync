@@ -1,0 +1,62 @@
+{
+  "name": "ninesport-events-room-sync",
+  "private": true,
+  "version": "0.0.0",
+  "description": "A React hook to manage events syncronization in a room",
+  "type": "module",
+  "main": "./dist/ninesport-events-room-sync.umd.cjs",
+  "module": "./dist/ninesport-events-room-sync.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/ninesport-events-room-sync.js",
+      "require": "./dist/ninesport-events-room-sync.umd.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ninesport/ninesport-events-room-sync.git"
+  },
+  "homepage": "https://github.com/Ninesport/ninesport-events-room-sync#readme",
+  "bugs": {
+    "url": "https://github.com/Ninesport/ninesport-events-room-sync/issues"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "test": "vitest",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview",
+    "publish": "yarn test && yarn build && npm publish"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.4.2",
+    "@testing-library/react": "^14.2.1",
+    "@types/node": "^20.11.24",
+    "@types/react": "^18.2.56",
+    "@types/react-dom": "^18.2.19",
+    "@typescript-eslint/eslint-plugin": "^7.8.0",
+    "@typescript-eslint/parser": "^7.8.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "eslint-plugin-react-refresh": "^0.4.6",
+    "jsdom": "^24.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "typescript": "^5.2.2",
+    "vite": "^5.1.4",
+    "vite-plugin-dts": "^3.7.3",
+    "vitest": "^1.3.1"
+  },
+  "author": "ninesport",
+  "license": "MIT"
+}
